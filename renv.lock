@@ -9,6 +9,22 @@
     ]
   },
   "Packages": {
+    "WheresCroc": {
+      "Package": "WheresCroc",
+      "Version": "1.2.2",
+      "Source": "Local",
+      "Type": "Package",
+      "Title": "Package for the Where's Croc project in the AI course at Uppsala University",
+      "Author": "Mike Ashcroft",
+      "Maintainer": "Andreina Francisco <maria.andreina.francisco@it.uu.se>",
+      "Description": "Package for the Where's Croc project in the AI course at Uppsala University Important functions: - runWheresCroc Run the Where's Croc game - testWC Test the performance of your control function on 500 games.",
+      "License": "What license is it under?",
+      "Encoding": "UTF-8",
+      "RoxygenNote": "6.0.1",
+      "NeedsCompilation": "no",
+      "RemoteType": "local",
+      "RemoteUrl": "WheresCroc_1.2.2.tar.gz"
+    },
     "renv": {
       "Package": "renv",
       "Version": "1.3.1",
