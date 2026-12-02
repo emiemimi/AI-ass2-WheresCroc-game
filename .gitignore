@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+
+/WheresCroc/
+/WheresCroc_1.2.2.tar.gz
